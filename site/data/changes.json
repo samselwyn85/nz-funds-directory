@@ -628,5 +628,86 @@
   "text": "The funder updated this page",
   "url": "https://hamilton.govt.nz/",
   "needsReview": true
+ },
+ {
+  "date": "2026-12-04",
+  "fund": "eeca-co-funding",
+  "name": "EECA co-funding",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.eeca.govt.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-04",
+  "fund": "pub-charity-grants",
+  "name": "Pub Charity grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.pubcharitylimited.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-04",
+  "fund": "foundation-north-grants",
+  "name": "Foundation North grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.foundationnorth.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-04",
+  "fund": "tect-community-grants",
+  "name": "TECT community grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.tect.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-04",
+  "fund": "tect-community-grants",
+  "name": "TECT community grants",
+  "kind": "round_open",
+  "text": "Applications look to be open now",
+  "url": "https://www.tect.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-04",
+  "fund": "bay-trust-grants",
+  "name": "Bay Trust grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.baytrust.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-04",
+  "fund": "eastern-central-community-trust-grants",
+  "name": "Eastern & Central Community Trust grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.ecct.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-04",
+  "fund": "otago-community-trust-grants",
+  "name": "Otago Community Trust grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.oct.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-04",
+  "fund": "hamilton-city-council-grants",
+  "name": "Hamilton City Council grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://hamilton.govt.nz/",
+  "needsReview": true
  }
 ]
