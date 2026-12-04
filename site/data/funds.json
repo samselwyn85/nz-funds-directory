@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T05:19:17+13:00",
+  "updated": "2026-12-05T10:48:53+13:00",
   "funds": [
     {
       "id": "lottery-community",
@@ -23,7 +23,7 @@
       "summary": "Funding for community groups that build stronger, more resilient communities. Applied for through DIA Community Matters.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "blocked",
       "verified": false,
       "history": [
@@ -54,7 +54,7 @@
       "summary": "Locally decided grants for grassroots groups, run through 37 local distribution committees across Aotearoa.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "blocked",
       "verified": false,
       "history": [
@@ -86,7 +86,7 @@
       "summary": "Grants and programmes for artists, arts organisations and Pacific and Māori arts.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false
     },
@@ -111,7 +111,7 @@
       "summary": "Small grants for local arts projects, administered by each district or city council.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false
     },
@@ -137,7 +137,7 @@
       "summary": "Funds for play, active recreation and sport, including Tū Manawa Active Aotearoa via regional sports trusts.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "moved",
       "verified": false,
       "history": [
@@ -170,7 +170,7 @@
       "summary": "Funding for New Zealand screen, music, podcasts and journalism content.",
       "nextDeadline": "2027-01-07",
       "roundStatus": "open",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false,
       "history": [
@@ -218,7 +218,7 @@
       "summary": "Heritage, commemoration and cultural sector funds from Manatū Taonga.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "blocked",
       "verified": false,
       "history": [
@@ -249,7 +249,7 @@
       "summary": "Supports community-led conservation projects on public and private land.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false
     },
@@ -275,7 +275,7 @@
       "summary": "Funds projects that reduce waste and increase resource recovery.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false
     },
@@ -301,7 +301,7 @@
       "summary": "Investment for whānau, hapū, iwi and Māori communities, including marae support.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "moved",
       "verified": false,
       "history": [
@@ -334,7 +334,7 @@
       "summary": "Funding to revitalise te reo Māori in homes and communities.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "moved",
       "verified": false,
       "history": [
@@ -367,7 +367,7 @@
       "summary": "Co-funding for low-emissions energy and transport projects.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false,
       "history": [
@@ -407,7 +407,7 @@
       "summary": "Funding for food, fibre, rural communities and land projects.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false,
       "history": [
@@ -449,7 +449,7 @@
       "summary": "Government grants and programmes for businesses, searchable through Funding Explorer.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false,
       "history": [
@@ -484,7 +484,7 @@
       "summary": "One of NZ's largest gaming trusts. Funds amateur sport, community, arts and education groups near its venues.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false
     },
@@ -512,7 +512,7 @@
       "summary": "Gaming trust grants for community, sport and emergency services groups.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false,
       "history": [
@@ -538,6 +538,10 @@
         },
         {
           "date": "2026-12-04",
+          "text": "The funder updated this page"
+        },
+        {
+          "date": "2026-12-05",
           "text": "The funder updated this page"
         }
       ]
@@ -566,7 +570,7 @@
       "summary": "Grants to community groups in areas where its gaming venues operate.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "moved",
       "verified": false,
       "history": [
@@ -599,7 +603,7 @@
       "summary": "Gaming trust grants for authorised community purposes.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "broken",
       "verified": false,
       "history": [
@@ -631,7 +635,7 @@
       "summary": "Gaming trust grants returned to communities where funds are raised.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "broken",
       "verified": false,
       "history": [
@@ -663,7 +667,7 @@
       "summary": "Gaming trust grants for community and sporting groups.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "broken",
       "verified": false,
       "history": [
@@ -698,7 +702,7 @@
       "summary": "Gaming trust grants with a strong focus on local sport and community.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false
     },
@@ -724,7 +728,7 @@
       "summary": "Gaming trust grants for community, sport and charitable purposes.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "broken",
       "verified": false,
       "history": [
@@ -761,7 +765,7 @@
       "summary": "Community trust for Tāmaki Makaurau and Te Tai Tokerau, with grants and long-term investments.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false,
       "history": [
@@ -808,6 +812,10 @@
         {
           "date": "2026-12-04",
           "text": "The funder updated this page"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "The funder updated this page"
         }
       ]
     },
@@ -838,7 +846,7 @@
       "summary": "Community trust funding learn, support, participate and connect outcomes in its regions.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false
     },
@@ -867,7 +875,7 @@
       "summary": "Community trust grants for groups across the Waikato.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false
     },
@@ -894,7 +902,7 @@
       "summary": "Community grants for Tauranga and the Western Bay of Plenty.",
       "nextDeadline": null,
       "roundStatus": "open",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "moved",
       "verified": false,
       "history": [
@@ -936,7 +944,7 @@
       "summary": "Community trust for the eastern Bay of Plenty.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false,
       "history": [
@@ -969,7 +977,7 @@
       "summary": "Grants for community groups in the Rotorua district.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false,
       "history": [
@@ -1004,7 +1012,7 @@
       "summary": "Community trust for the Wellington region.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false
     },
@@ -1032,7 +1040,7 @@
       "summary": "Community trust grants across the lower North Island's eastern and central regions.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false,
       "history": [
@@ -1079,6 +1087,10 @@
         {
           "date": "2026-12-04",
           "text": "The funder updated this page"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "The funder updated this page"
         }
       ]
     },
@@ -1105,7 +1117,7 @@
       "summary": "Community foundation for Taranaki (formerly TSB Community Trust).",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false,
       "history": [
@@ -1167,7 +1179,7 @@
       "summary": "Community trust grants for Otago groups.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false,
       "history": [
@@ -1200,7 +1212,7 @@
       "summary": "Community trust for Southland and parts of Otago.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false
     },
@@ -1228,7 +1240,7 @@
       "summary": "Family trust focused on a socially just and inclusive Aotearoa.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false
     },
@@ -1255,7 +1267,7 @@
       "summary": "Family foundation funding mostly through local funding managers and partners.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false
     },
@@ -1281,7 +1293,7 @@
       "summary": "Family foundation partnering with communities for change.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false
     },
@@ -1307,7 +1319,7 @@
       "summary": "Supports health, education and youth programmes, mainly in Auckland.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "broken",
       "verified": false,
       "history": [
@@ -1341,7 +1353,7 @@
       "summary": "Distributes from many charitable trusts and scholarships it manages.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false
     },
@@ -1368,7 +1380,7 @@
       "summary": "Grants and scholarships from charitable trusts Public Trust administers.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false
     },
@@ -1394,7 +1406,7 @@
       "summary": "Community foundation for the Western Bay of Plenty.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false,
       "history": [
@@ -1425,7 +1437,7 @@
       "summary": "Philanthropy NZ's own guide to finding funders. Useful cross-check.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false
     },
@@ -1454,7 +1466,7 @@
       "summary": "Local board and regional grants for Auckland communities.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "broken",
       "verified": false,
       "history": [
@@ -1487,7 +1499,7 @@
       "summary": "City council grants for community, arts and environment projects.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "blocked",
       "verified": false,
       "history": [
@@ -1520,7 +1532,7 @@
       "summary": "Community funding from Christchurch City Council and its community boards.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false
     },
@@ -1547,7 +1559,7 @@
       "summary": "Community, arts and heritage grants from Dunedin City Council.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "blocked",
       "verified": false,
       "history": [
@@ -1579,7 +1591,7 @@
       "summary": "Community and events funding for Kirikiriroa Hamilton.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false,
       "history": [
@@ -1597,6 +1609,10 @@
         },
         {
           "date": "2026-12-04",
+          "text": "The funder updated this page"
+        },
+        {
+          "date": "2026-12-05",
           "text": "The funder updated this page"
         }
       ]
@@ -1622,7 +1638,7 @@
       "summary": "Council grants for Tasman communities.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "ok",
       "verified": false
     },
@@ -1647,7 +1663,7 @@
       "summary": "Council funding and a district funding finder for Selwyn.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "blocked",
       "verified": false,
       "history": [
@@ -1678,7 +1694,7 @@
       "summary": "Council community funding for the Manawatū district.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "blocked",
       "verified": false,
       "history": [
@@ -1709,7 +1725,7 @@
       "summary": "Z stations share a pool of funding among local groups each year, chosen with customer votes.",
       "nextDeadline": null,
       "roundStatus": "unknown",
-      "lastChecked": "2026-12-04T05:19:17+13:00",
+      "lastChecked": "2026-12-05T10:48:53+13:00",
       "linkStatus": "moved",
       "verified": false,
       "history": [
