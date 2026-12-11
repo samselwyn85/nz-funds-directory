@@ -997,5 +997,68 @@
   "text": "The funder updated this page",
   "url": "https://hamilton.govt.nz/",
   "needsReview": true
+ },
+ {
+  "date": "2026-12-11",
+  "fund": "pub-charity-grants",
+  "name": "Pub Charity grants",
+  "kind": "link_blocked",
+  "text": "Site refused our checker (403); needs a manual look",
+  "url": "https://www.pubcharitylimited.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-11",
+  "fund": "foundation-north-grants",
+  "name": "Foundation North grants",
+  "kind": "link_blocked",
+  "text": "Site refused our checker (403); needs a manual look",
+  "url": "https://www.foundationnorth.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-11",
+  "fund": "rata-foundation-grants",
+  "name": "Rātā Foundation grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.ratafoundation.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-11",
+  "fund": "tect-community-grants",
+  "name": "TECT community grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.tect.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-11",
+  "fund": "eastern-central-community-trust-grants",
+  "name": "Eastern & Central Community Trust grants",
+  "kind": "link_blocked",
+  "text": "Site refused our checker (403); needs a manual look",
+  "url": "https://www.ecct.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-11",
+  "fund": "toi-foundation-grants",
+  "name": "Toi Foundation grants",
+  "kind": "link_moved",
+  "text": "Page has moved to https://www.toifoundation.org.nz/sitehost-verify?r=%2f%3f",
+  "url": "https://www.toifoundation.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-11",
+  "fund": "toi-foundation-grants",
+  "name": "Toi Foundation grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.toifoundation.org.nz/",
+  "needsReview": true
  }
 ]
