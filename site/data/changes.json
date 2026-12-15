@@ -1231,5 +1231,149 @@
   "text": "The funder updated this page",
   "url": "https://hamilton.govt.nz/",
   "needsReview": true
+ },
+ {
+  "date": "2026-12-16",
+  "fund": "nz-on-air-funding",
+  "name": "NZ On Air funding",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.nzonair.govt.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-16",
+  "fund": "government-business-funding-funding-explorer",
+  "name": "Government business funding (Funding Explorer)",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.business.govt.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-16",
+  "fund": "pub-charity-grants",
+  "name": "Pub Charity grants",
+  "kind": "link_ok",
+  "text": "Link is working again",
+  "url": "https://www.pubcharitylimited.org.nz/",
+  "needsReview": false
+ },
+ {
+  "date": "2026-12-16",
+  "fund": "foundation-north-grants",
+  "name": "Foundation North grants",
+  "kind": "link_ok",
+  "text": "Link is working again",
+  "url": "https://www.foundationnorth.org.nz/",
+  "needsReview": false
+ },
+ {
+  "date": "2026-12-16",
+  "fund": "foundation-north-grants",
+  "name": "Foundation North grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.foundationnorth.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-16",
+  "fund": "rata-foundation-grants",
+  "name": "Rātā Foundation grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.ratafoundation.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-16",
+  "fund": "trust-waikato-grants",
+  "name": "Trust Waikato grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.trustwaikato.co.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-16",
+  "fund": "trust-waikato-grants",
+  "name": "Trust Waikato grants",
+  "kind": "new_date",
+  "text": "New closing date found: 23 December 2026",
+  "url": "https://www.trustwaikato.co.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-16",
+  "fund": "tect-community-grants",
+  "name": "TECT community grants",
+  "kind": "link_broken",
+  "text": "Link is broken ([Errno 111] Connection refused)",
+  "url": "https://www.tect.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-16",
+  "fund": "rotorua-trust-grants",
+  "name": "Rotorua Trust grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.rotoruatrust.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-16",
+  "fund": "eastern-central-community-trust-grants",
+  "name": "Eastern & Central Community Trust grants",
+  "kind": "link_ok",
+  "text": "Link is working again",
+  "url": "https://www.ecct.org.nz/",
+  "needsReview": false
+ },
+ {
+  "date": "2026-12-16",
+  "fund": "eastern-central-community-trust-grants",
+  "name": "Eastern & Central Community Trust grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.ecct.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-16",
+  "fund": "toi-foundation-grants",
+  "name": "Toi Foundation grants",
+  "kind": "link_ok",
+  "text": "Link is working again",
+  "url": "https://www.toifoundation.org.nz/",
+  "needsReview": false
+ },
+ {
+  "date": "2026-12-16",
+  "fund": "toi-foundation-grants",
+  "name": "Toi Foundation grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.toifoundation.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-16",
+  "fund": "j-r-mckenzie-trust-grants",
+  "name": "J R McKenzie Trust grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.jrmckenzie.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-16",
+  "fund": "todd-foundation",
+  "name": "Todd Foundation",
+  "kind": "link_broken",
+  "text": "Link is broken ([Errno 111] Connection refused)",
+  "url": "https://www.toddfoundation.org.nz/",
+  "needsReview": true
  }
 ]
