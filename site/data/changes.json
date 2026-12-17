@@ -1501,5 +1501,77 @@
   "text": "The funder updated this page",
   "url": "https://www.oct.org.nz/",
   "needsReview": true
+ },
+ {
+  "date": "2026-12-18",
+  "fund": "eeca-co-funding",
+  "name": "EECA co-funding",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.eeca.govt.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-18",
+  "fund": "government-business-funding-funding-explorer",
+  "name": "Government business funding (Funding Explorer)",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.business.govt.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-18",
+  "fund": "pub-charity-grants",
+  "name": "Pub Charity grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.pubcharitylimited.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-18",
+  "fund": "pub-charity-grants",
+  "name": "Pub Charity grants",
+  "kind": "new_date",
+  "text": "New closing date found: 24 December 2026",
+  "url": "https://www.pubcharitylimited.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-18",
+  "fund": "foundation-north-grants",
+  "name": "Foundation North grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.foundationnorth.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-18",
+  "fund": "rata-foundation-grants",
+  "name": "Rātā Foundation grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.ratafoundation.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-18",
+  "fund": "eastern-central-community-trust-grants",
+  "name": "Eastern & Central Community Trust grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.ecct.org.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-18",
+  "fund": "community-trust-south-grants",
+  "name": "Community Trust South grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.communitytrustsouth.nz/",
+  "needsReview": true
  }
 ]
