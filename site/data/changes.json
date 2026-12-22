@@ -1807,5 +1807,41 @@
   "text": "The funder updated this page",
   "url": "https://www.toifoundation.org.nz/",
   "needsReview": true
+ },
+ {
+  "date": "2026-12-23",
+  "fund": "te-matawai-investment",
+  "name": "Te Mātāwai investment",
+  "kind": "link_blocked",
+  "text": "Site refused our checker (403); needs a manual look",
+  "url": "https://www.tematawai.maori.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-23",
+  "fund": "mpi-funding-programmes",
+  "name": "MPI funding programmes",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.mpi.govt.nz/funding-rural-support/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-23",
+  "fund": "perpetual-guardian-foundation",
+  "name": "Perpetual Guardian Foundation",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://www.perpetualguardian.co.nz/",
+  "needsReview": true
+ },
+ {
+  "date": "2026-12-23",
+  "fund": "hamilton-city-council-grants",
+  "name": "Hamilton City Council grants",
+  "kind": "page_changed",
+  "text": "The funder updated this page",
+  "url": "https://hamilton.govt.nz/",
+  "needsReview": true
  }
 ]
